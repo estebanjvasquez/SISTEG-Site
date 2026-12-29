@@ -22,6 +22,7 @@
   <meta name="twitter:description" content="Automate manual work, modernize operations and scale faster with AI + Microsoft Cloud." />
   <meta name="twitter:image" content="https://www.sisteg.net/assets/logo-sisteg-BBNkfYBZ.png" />
   <link rel="icon" href="favicon.ico" />
+  <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://www.sisteg.net/llms.txt" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -30,19 +31,19 @@
     :root{
       --graphite:#070b12;
       --graphite-2:#0b1220;
-      --ink:#111827;
+      --ink:#0f172a;
       --text:#172033;
-      --muted:#647085;
+      --muted:#526074;
       --soft:#f6f8fb;
       --surface:#ffffff;
-      --surface-2:#f9fbff;
-      --line:#e6ebf2;
-      --line-dark:rgba(255,255,255,.12);
-      --blue:#1668ff;
-      --blue-2:#2f7dff;
-      --cyan:#19d3ff;
-      --cyan-soft:#dff8ff;
-      --green:#22c55e;
+      --surface-2:#f8fafc;
+      --line:#e2e8f0;
+      --line-dark:rgba(255,255,255,.14);
+      --blue:#0f4cd8;
+      --blue-2:#1d63ed;
+      --cyan:#0ea5e9;
+      --cyan-soft:#e0f2fe;
+      --green:#059669;
       --amber:#f59e0b;
       --danger:#ef4444;
       --shadow:0 22px 60px rgba(15,23,42,.10);
@@ -75,7 +76,8 @@
     h2{font-size:clamp(36px,5vw,62px);font-weight:800}
     h3{font-size:22px;font-weight:750}
     .lead{font-size:clamp(18px,2vw,22px);color:var(--muted);max-width:720px;line-height:1.55}
-    .dark .lead{color:#a9b7cc}
+    .dark .lead{color:#b6c3d6}
+    a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
     .gradient-text{background:linear-gradient(92deg,#1668ff 0%,#19d3ff 92%);-webkit-background-clip:text;background-clip:text;color:transparent}
     .section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:48px;margin-bottom:44px}
     .section-head .lead{max-width:450px;font-size:17px}
@@ -120,7 +122,7 @@
     .dashboard{position:absolute;inset:24px 0 auto auto;width:min(100%,560px);border:1px solid rgba(255,255,255,.78);border-radius:34px;background:linear-gradient(180deg,rgba(255,255,255,.96),rgba(248,251,255,.86));box-shadow:var(--shadow-strong);overflow:hidden;backdrop-filter:blur(24px)}
     .dash-top{height:58px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;border-bottom:1px solid var(--line);background:rgba(255,255,255,.8)}
     .window-dots{display:flex;gap:7px}.window-dots span{width:10px;height:10px;border-radius:50%;background:#d7dee9}.window-dots span:first-child{background:#ff6b6b}.window-dots span:nth-child(2){background:#ffd166}.window-dots span:nth-child(3){background:#22c55e}
-    .dash-status{display:inline-flex;align-items:center;gap:8px;padding:7px 10px;border-radius:999px;background:#ecfdf5;color:#087443;font-size:12px;font-weight:800}.dash-status span{width:7px;height:7px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 5px rgba(34,197,94,.14)}
+    .dash-status{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:#ecfdf5;color:#065f46;font-size:12px;font-weight:800;white-space:nowrap;flex-shrink:0}.dash-status span{width:7px;height:7px;border-radius:50%;background:#10b981;box-shadow:0 0 0 5px rgba(16,185,129,.14)}
     .dash-body{display:grid;grid-template-columns:190px 1fr;min-height:500px}
     .dash-side{padding:18px;border-right:1px solid var(--line);background:rgba(248,250,252,.9)}
     .side-title{font-size:11px;font-weight:850;letter-spacing:.12em;text-transform:uppercase;color:#8390a3;margin-bottom:14px}
@@ -128,9 +130,11 @@
     .dash-main{padding:20px;display:grid;gap:16px;background:linear-gradient(180deg,#fff,#f8fbff)}
     .ai-panel{padding:18px;border:1px solid var(--line);border-radius:22px;background:#fff;box-shadow:0 14px 38px rgba(15,23,42,.06)}
     .ai-panel-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}.ai-panel h3{font-size:18px}.badge{display:inline-flex;align-items:center;gap:7px;border-radius:999px;padding:6px 9px;background:#eef5ff;color:#155bd7;font-size:11px;font-weight:850;text-transform:uppercase;letter-spacing:.08em}
-    .process-list{display:grid;gap:10px}.process-row{display:grid;grid-template-columns:24px 1fr auto;align-items:center;gap:10px;padding:11px;border:1px solid #edf1f7;border-radius:16px;background:#fbfdff}.process-icon{width:24px;height:24px;border-radius:9px;background:linear-gradient(135deg,var(--blue),var(--cyan))}.process-row strong{font-size:13px;color:#1f2937}.process-row span{font-size:12px;color:#7a8595}.progress{width:70px;height:7px;border-radius:999px;background:#eaf0f8;overflow:hidden}.progress i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,var(--blue),var(--cyan))}
+    .process-list{display:grid;gap:10px}.process-row{display:grid;grid-template-columns:24px 1fr auto;align-items:center;gap:12px;padding:12px;border:1px solid #e8eef6;border-radius:16px;background:#fbfdff}.process-icon{width:24px;height:24px;border-radius:9px;background:linear-gradient(135deg,var(--blue),var(--cyan))}.process-row strong{display:block;font-size:13px;line-height:1.25;color:#0f172a}.process-row span{display:block;margin-top:2px;font-size:11.5px;line-height:1.3;color:#5b6779}.progress{width:64px;height:7px;border-radius:999px;background:#e5edf7;overflow:hidden}.progress i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,var(--blue),var(--cyan))}
     .mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.mini-card{padding:16px;border:1px solid var(--line);border-radius:20px;background:#fff}.mini-card span{font-size:12px;font-weight:750;color:#7a8595}.mini-card strong{display:block;margin-top:6px;font-size:26px;letter-spacing:-.06em;color:var(--ink)}
-    .floating-metric{position:absolute;z-index:3;padding:15px 16px;border:1px solid rgba(255,255,255,.76);border-radius:20px;background:rgba(255,255,255,.86);box-shadow:0 20px 48px rgba(15,23,42,.12);backdrop-filter:blur(18px);animation:float 5s ease-in-out infinite}.floating-metric strong{display:block;font-size:26px;color:var(--ink);letter-spacing:-.06em}.floating-metric span{font-size:12px;font-weight:800;color:var(--muted)}.fm-1{left:0;top:98px}.fm-2{right:-8px;bottom:92px;animation-delay:-1.4s}.fm-3{left:42px;bottom:24px;animation-delay:-2.1s}
+    .floating-metric{position:absolute;z-index:3;padding:12px 15px;border:1px solid rgba(226,232,240,.92);border-radius:18px;background:rgba(255,255,255,.94);box-shadow:0 16px 40px rgba(15,23,42,.12);backdrop-filter:blur(18px);animation:float 5s ease-in-out infinite}.floating-metric strong{display:block;font-size:22px;color:var(--ink);letter-spacing:-.05em;line-height:1.05}.floating-metric span{font-size:11.5px;font-weight:750;color:var(--muted)}.fm-1{left:-16px;top:-6px}.fm-2{right:-10px;bottom:76px;animation-delay:-1.4s}.fm-3{left:28px;bottom:6px;animation-delay:-2.1s}
+    .faq-list{display:grid;gap:12px;max-width:860px}.faq-item{border:1px solid var(--line);border-radius:20px;background:#fff;padding:0 24px;box-shadow:0 8px 24px rgba(15,23,42,.04);transition:border-color .2s,box-shadow .2s}.faq-item[open]{border-color:rgba(15,76,216,.28);box-shadow:0 14px 36px rgba(15,23,42,.07)}.faq-item summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0;font-weight:750;font-size:17px;color:var(--ink)}.faq-item summary::-webkit-details-marker{display:none}.faq-item summary::after{content:'+';font-size:22px;font-weight:500;color:var(--blue);flex-shrink:0;transition:transform .2s}.faq-item[open] summary::after{content:'−'}.faq-item p{padding:0 0 22px;color:var(--muted);font-size:15px;line-height:1.65;max-width:74ch}
+    .trust-micro{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:14px;font-size:12px;font-weight:600;color:#b6c3d6}
     @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
 
     .trust{padding:28px 0 0}.trust-shell{border:1px solid var(--line);border-radius:26px;background:rgba(255,255,255,.76);box-shadow:0 14px 42px rgba(15,23,42,.06);padding:18px;display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center}.trust-label{font-size:12px;font-weight:850;letter-spacing:.12em;text-transform:uppercase;color:#7d899b}.trust-badges{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}.tech-badge{display:inline-flex;align-items:center;gap:9px;padding:10px 13px;border:1px solid #e5ebf4;border-radius:999px;background:#fff;color:#344055;font-size:13px;font-weight:800}.ms-grid{display:grid;grid-template-columns:repeat(2,7px);gap:2px}.ms-grid i{width:7px;height:7px}.ms-grid i:nth-child(1){background:#f25022}.ms-grid i:nth-child(2){background:#7fba00}.ms-grid i:nth-child(3){background:#00a4ef}.ms-grid i:nth-child(4){background:#ffb900}
@@ -176,6 +180,7 @@
           <li><a href="#workflow" data-i18n="nav.workflow">AI Workflows</a></li>
           <li><a href="#industrias" data-i18n="nav.industries">Industrias</a></li>
           <li><a href="#casos" data-i18n="nav.cases">Casos</a></li>
+          <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
           <li><a href="#contacto" data-i18n="nav.contact">Contacto</a></li>
         </ul>
       </nav>
@@ -408,6 +413,44 @@
       </div>
     </section>
 
+    <section class="section" id="faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow reveal"><span class="pulse"></span><span data-i18n="faq.label">Preguntas frecuentes</span></p>
+            <h2 id="faq-heading" class="reveal d1" data-i18n="faq.heading">Respuestas claras antes de iniciar.</h2>
+          </div>
+          <p class="lead reveal d2" data-i18n="faq.lead">Todo lo que necesitas saber sobre alcance, tiempos, seguridad y cómo trabajamos con tu equipo.</p>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item reveal" open>
+            <summary data-i18n="faq.1.q">¿Qué puede automatizar SISTEG en los primeros 30 días?</summary>
+            <p data-i18n="faq.1.a">Priorizamos flujos de alto impacto y rápida implementación: calificación automática de leads, triage de soporte con AI Agents, procesamiento de documentos y facturas, aprobaciones internas en Microsoft Teams/SharePoint y reportes ejecutivos en Power BI.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary data-i18n="faq.2.q">¿Necesitamos tener Microsoft 365 Copilot para trabajar con ustedes?</summary>
+            <p data-i18n="faq.2.a">No. Podemos implementar automatizaciones con Microsoft 365, Power Platform, n8n y APIs de IA sin licencias Copilot. Si ya planeas adoptarlo, primero preparamos permisos, datos y casos de uso para que el ROI sea medible.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary data-i18n="faq.3.q">¿Cómo protegen la seguridad y privacidad de nuestros datos?</summary>
+            <p data-i18n="faq.3.a">Aplicamos mínimo privilegio, control de accesos basado en roles, trazabilidad de acciones y límites claros de datos. No exponemos credenciales ni entrenamos modelos públicos con información confidencial de tu empresa. NDA disponible bajo solicitud.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary data-i18n="faq.4.q">¿Cuánto cuesta una implementación o un AI Audit?</summary>
+            <p data-i18n="faq.4.a">La llamada inicial de diagnóstico de 30 minutos no tiene costo ni compromiso. Después entregamos un roadmap con quick wins y presupuesto cerrado por fase o modalidad mensual de Managed AI Operations según el alcance.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary data-i18n="faq.5.q">¿Atienden empresas en Latinoamérica y Estados Unidos?</summary>
+            <p data-i18n="faq.5.a">Sí. Trabajamos de forma remota e integrada con equipos en español e inglés en toda Latinoamérica y Estados Unidos, con respuesta ejecutiva en menos de 24 horas hábiles.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary data-i18n="faq.6.q">¿Cuál es la diferencia entre sisteg.net y sisteg.group?</summary>
+            <p data-i18n="faq.6.a">sisteg.net se enfoca en AI Operations, agentes de IA, Microsoft 365, Copilot, Power Platform y automatización de procesos para PyMES y mid-market. Nuestra firma hermana SISTEG GROUP Inc. (sisteg.group) lidera proyectos de ingeniería industrial SCADA/PLC, Honeywell Experion PKS y aplicaciones web empresariales en EE. UU.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
     <section class="section tight" id="audit">
       <div class="container">
         <div class="audit-cta reveal">
@@ -433,9 +476,14 @@
           <h2 data-i18n="contact.heading">Hablemos de tu operación.</h2>
           <p class="lead" data-i18n="contact.lead">Cuéntanos dónde hay fricción. Te ayudaremos a detectar procesos automatizables, oportunidades con Microsoft 365 y casos de uso AI con ROI claro.</p>
           <div class="contact-details">
-            <div class="contact-row"><span class="mini-icon">@</span><span>info@sisteg.net</span></div>
+            <div class="contact-row"><span class="mini-icon">@</span><a href="mailto:info@sisteg.net">info@sisteg.net</a></div>
             <div class="contact-row"><span class="mini-icon">↗</span><span data-i18n="contact.location">Latinoamérica y Estados Unidos</span></div>
             <div class="contact-row"><span class="mini-icon">✓</span><span data-i18n="contact.response">Respuesta ejecutiva en menos de 24 horas</span></div>
+          </div>
+          <div class="trust-micro">
+            <span data-i18n="trust.m1">✓ Diagnóstico de 30 min sin costo</span>
+            <span data-i18n="trust.m2">✓ NDA disponible bajo solicitud</span>
+            <span data-i18n="trust.m3">✓ Español e inglés</span>
           </div>
         </div>
 
@@ -512,7 +560,9 @@
           <ul class="footer-links">
             <li><a href="#workflow" data-i18n="nav.workflow">AI Workflows</a></li>
             <li><a href="#casos" data-i18n="nav.cases">Casos</a></li>
+            <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
             <li><a href="#audit" data-i18n="nav.cta">Agendar AI Audit</a></li>
+            <li><a href="https://www.sisteg.group/" target="_blank" rel="noopener">SISTEG GROUP (SCADA &amp; US)</a></li>
             <li><a href="mailto:info@sisteg.net">info@sisteg.net</a></li>
           </ul>
         </div>
@@ -526,15 +576,79 @@
 
   <script type="application/ld+json">
   {
-    "@context":"https://schema.org",
-    "@type":"ProfessionalService",
-    "name":"SISTEG",
-    "description":"AI Operations and Microsoft Automation Partner for SMB and mid-market companies.",
-    "url":"https://www.sisteg.net/",
-    "email":"info@sisteg.net",
-    "sameAs":["https://www.sisteg.group/"],
-    "areaServed":["Latin America","United States"],
-    "serviceType":["AI Automation","Microsoft 365 Automation","AI Agents","Workflow Automation","Power Platform","Copilot Solutions","SharePoint Solutions"]
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://www.sisteg.net/#organization",
+        "name": "SISTEG",
+        "description": "AI Operations and Microsoft Automation Partner for SMB and mid-market companies across Latin America and the United States.",
+        "url": "https://www.sisteg.net/",
+        "logo": "https://www.sisteg.net/assets/logo-sisteg-BBNkfYBZ.png",
+        "email": "info@sisteg.net",
+        "sameAs": ["https://www.sisteg.group/"],
+        "areaServed": ["Latin America", "United States"],
+        "availableLanguage": ["Spanish", "English"],
+        "knowsAbout": ["AI Automation", "AI Agents", "Microsoft 365", "Microsoft Copilot", "Power Platform", "SharePoint", "n8n", "Workflow Automation"],
+        "serviceType": ["AI Automation", "Microsoft 365 Automation", "AI Agents", "Workflow Automation", "Power Platform", "Copilot Solutions", "SharePoint Solutions"],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "AI & Microsoft Automation Services",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI Automation" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI Agents" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Microsoft 365 Optimization" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Copilot Enablement" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Power Platform Solutions" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Managed AI Operations" } }
+          ]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.sisteg.net/#website",
+        "url": "https://www.sisteg.net/",
+        "name": "SISTEG",
+        "inLanguage": ["es", "en"],
+        "publisher": { "@id": "https://www.sisteg.net/#organization" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.sisteg.net/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Qué puede automatizar SISTEG en los primeros 30 días?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Priorizamos flujos de alto impacto y rápida implementación: calificación automática de leads, triage de soporte con AI Agents, procesamiento de documentos y facturas, aprobaciones internas en Microsoft Teams/SharePoint y reportes ejecutivos en Power BI." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Necesitamos tener Microsoft 365 Copilot para trabajar con ustedes?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. Podemos implementar automatizaciones con Microsoft 365, Power Platform, n8n y APIs de IA sin licencias Copilot. Si ya planeas adoptarlo, primero preparamos permisos, datos y casos de uso para que el ROI sea medible." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo protegen la seguridad y privacidad de nuestros datos?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Aplicamos mínimo privilegio, control de accesos basado en roles, trazabilidad de acciones y límites claros de datos. No exponemos credenciales ni entrenamos modelos públicos con información confidencial de tu empresa. NDA disponible bajo solicitud." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuánto cuesta una implementación o un AI Audit?",
+            "acceptedAnswer": { "@type": "Answer", "text": "La llamada inicial de diagnóstico de 30 minutos no tiene costo ni compromiso. Después entregamos un roadmap con quick wins y presupuesto cerrado por fase o modalidad mensual de Managed AI Operations según el alcance." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Atienden empresas en Latinoamérica y Estados Unidos?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Sí. Trabajamos de forma remota e integrada con equipos en español e inglés en toda Latinoamérica y Estados Unidos, con respuesta ejecutiva en menos de 24 horas hábiles." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuál es la diferencia entre sisteg.net y sisteg.group?",
+            "acceptedAnswer": { "@type": "Answer", "text": "sisteg.net se enfoca en AI Operations, agentes de IA, Microsoft 365, Copilot, Power Platform y automatización de procesos para PyMES y mid-market. Nuestra firma hermana SISTEG GROUP Inc. (sisteg.group) lidera proyectos de ingeniería industrial SCADA/PLC, Honeywell Experion PKS y aplicaciones web empresariales en EE. UU." }
+          }
+        ]
+      }
+    ]
   }
   </script>
 
@@ -547,7 +661,7 @@
     es: {
       'page.title':'SISTEG — AI Operations & Microsoft Automation Partner',
       'page.desc':'SISTEG automatiza operaciones para PyMES y Mid-Market en LATAM y Estados Unidos con AI Agents, Microsoft 365, Copilot, Power Platform y workflow automation empresarial.',
-      'nav.services':'Servicios','nav.workflow':'AI Workflows','nav.industries':'Industrias','nav.cases':'Casos','nav.contact':'Contacto','nav.cta':'Agendar AI Audit',
+      'nav.services':'Servicios','nav.workflow':'AI Workflows','nav.industries':'Industrias','nav.cases':'Casos','nav.faq':'FAQ','nav.contact':'Contacto','nav.cta':'Agendar AI Audit',
       'hero.eyebrow':'AI Operations Partner · Microsoft Cloud Automation','hero.title':'Automatiza operaciones con <span class="gradient-text">AI Agents</span> y Microsoft 365.','hero.lead':'Diseñamos workflows inteligentes, agentes AI e integraciones Microsoft para reducir trabajo manual, acelerar procesos y convertir tu operación en un sistema escalable.','hero.cta1':'Agendar AI Audit','hero.cta2':'Ver casos de uso',
       'proof.1':'operación automatizable en 30 días','proof.2':'años modernizando empresas','proof.3':'workflows y agentes activos','float.1':'trabajo manual','float.2':'respuesta más rápida','float.3':'ruteo con agente AI',
       'dash.status':'Automation live','dash.side':'Operations OS','dash.item1':'AI Agents','dash.title':'AI Workflow Control','dash.p1':'Calificación de leads','dash.p1s':'CRM + Email + resumen AI','dash.p2':'Procesamiento de facturas','dash.p2s':'OCR + aprobación automática','dash.p3':'Triage de soporte','dash.p3s':'Agente AI + alertas Teams','dash.kpi1':'Horas ahorradas','dash.kpi2':'Apps conectadas',
@@ -559,6 +673,14 @@
       'metrics.label':'ROI operacional','metrics.heading':'Mide la automatización como una inversión, no como un experimento.','metric.1':'Horas ahorradas al mes','metric.2':'Operaciones más rápidas','metric.3':'Menos costos administrativos','metric.4':'Tiempo de respuesta más rápido','metric.5':'Aumento de productividad',
       'industries.label':'Vertical playbooks','industries.heading':'Automatización diseñada para operaciones reales.','industries.lead':'Cada industria tiene procesos, riesgos y oportunidades diferentes. Adaptamos AI workflows al contexto del negocio.',
       'cases.label':'Transformaciones','cases.heading':'Antes y después operacional.','cases.lead':'Casos representativos del tipo de impacto que buscamos: menos tareas manuales, más visibilidad y procesos que escalan.','ba.before':'Antes','ba.after':'Después','case.1.meta':'Operaciones legales','case.1.title':'Automatización documental','case.1.before':'Revisión manual y seguimientos por email.','case.1.after':'AI extrae, clasifica y rutea archivos.','case.1.metric':'menos tiempo administrativo','case.2.meta':'Ventas + soporte','case.2.title':'Triage AI de clientes','case.2.before':'Respuesta lenta y sin ruteo por prioridad.','case.2.after':'El agente resume, etiqueta y escala.','case.2.metric':'respuesta inicial más rápida','case.3.meta':'Microsoft 365','case.3.title':'Hub operacional SharePoint','case.3.before':'Archivos dispersos entre email y drives.','case.3.after':'Hub estructurado con permisos y workflows.','case.3.metric':'single source of truth',
+      'faq.label':'Preguntas frecuentes','faq.heading':'Respuestas claras antes de iniciar.','faq.lead':'Todo lo que necesitas saber sobre alcance, tiempos, seguridad y cómo trabajamos con tu equipo.',
+      'faq.1.q':'¿Qué puede automatizar SISTEG en los primeros 30 días?','faq.1.a':'Priorizamos flujos de alto impacto y rápida implementación: calificación automática de leads, triage de soporte con AI Agents, procesamiento de documentos y facturas, aprobaciones internas en Microsoft Teams/SharePoint y reportes ejecutivos en Power BI.',
+      'faq.2.q':'¿Necesitamos tener Microsoft 365 Copilot para trabajar con ustedes?','faq.2.a':'No. Podemos implementar automatizaciones con Microsoft 365, Power Platform, n8n y APIs de IA sin licencias Copilot. Si ya planeas adoptarlo, primero preparamos permisos, datos y casos de uso para que el ROI sea medible.',
+      'faq.3.q':'¿Cómo protegen la seguridad y privacidad de nuestros datos?','faq.3.a':'Aplicamos mínimo privilegio, control de accesos basado en roles, trazabilidad de acciones y límites claros de datos. No exponemos credenciales ni entrenamos modelos públicos con información confidencial de tu empresa. NDA disponible bajo solicitud.',
+      'faq.4.q':'¿Cuánto cuesta una implementación o un AI Audit?','faq.4.a':'La llamada inicial de diagnóstico de 30 minutos no tiene costo ni compromiso. Después entregamos un roadmap con quick wins y presupuesto cerrado por fase o modalidad mensual de Managed AI Operations según el alcance.',
+      'faq.5.q':'¿Atienden empresas en Latinoamérica y Estados Unidos?','faq.5.a':'Sí. Trabajamos de forma remota e integrada con equipos en español e inglés en toda Latinoamérica y Estados Unidos, con respuesta ejecutiva en menos de 24 horas hábiles.',
+      'faq.6.q':'¿Cuál es la diferencia entre sisteg.net y sisteg.group?','faq.6.a':'sisteg.net se enfoca en AI Operations, agentes de IA, Microsoft 365, Copilot, Power Platform y automatización de procesos para PyMES y mid-market. Nuestra firma hermana SISTEG GROUP Inc. (sisteg.group) lidera proyectos de ingeniería industrial SCADA/PLC, Honeywell Experion PKS y aplicaciones web empresariales en EE. UU.',
+      'trust.m1':'✓ Diagnóstico de 30 min sin costo','trust.m2':'✓ NDA disponible bajo solicitud','trust.m3':'✓ Español e inglés',
       'audit.label':'AI Automation Assessment','audit.heading':'Descubre cuánto puedes automatizar en 30 días.','audit.lead':'Identificamos procesos de alto ROI, quick wins, riesgos de datos y un roadmap práctico para implementar AI + Microsoft Automation.','audit.cta1':'Solicitar diagnóstico','audit.cta2':'Ver transformaciones',
       'contact.label':'Llamada estratégica','contact.heading':'Hablemos de tu operación.','contact.lead':'Cuéntanos dónde hay fricción. Te ayudaremos a detectar procesos automatizables, oportunidades con Microsoft 365 y casos de uso AI con ROI claro.','contact.location':'Latinoamérica y Estados Unidos','contact.response':'Respuesta ejecutiva en menos de 24 horas',
       'form.nombre.label':'Nombre completo','form.correo.label':'Correo empresarial','form.empresa.label':'Empresa','form.telefono.label':'Teléfono','form.servicio.label':'Área prioritaria','form.mensaje.label':'¿Qué quieres automatizar?','form.opt':'opcional','form.submit':'Agendar llamada estratégica','form.privacy':'Al enviar este formulario, usaremos tus datos únicamente para responder tu solicitud. Para consultas de privacidad, escribe a info@sisteg.net.','form.sending':'Enviando...','form.nombre.ph':'María González','form.correo.ph':'maria@empresa.com','form.empresa.ph':'Nombre de tu empresa','form.telefono.ph':'+1 786 000 0000','form.mensaje.ph':'Ej: soporte, cotizaciones, documentos, aprobaciones, SharePoint, reportes...','select.default':'Selecciona una prioridad','select.ai':'AI Automation','select.agents':'AI Agents','select.m365':'Microsoft 365 Optimization','select.copilot':'Copilot Enablement','select.power':'Power Platform Solutions','select.workflow':'Workflow Automation','select.managed':'Managed AI Operations','select.other':'Otro','feedback.ok':'Mensaje enviado. Te contactaremos en menos de 24 horas.','err.nombre':'Por favor ingresa tu nombre completo.','err.correo':'Por favor ingresa un correo empresarial válido.','err.mensaje':'Por favor describe brevemente qué quieres automatizar.','err.server':'No se pudo enviar el mensaje. Intenta de nuevo o escríbenos a info@sisteg.net',
@@ -567,8 +689,8 @@
     en: {
       'page.title':'SISTEG — AI Operations & Microsoft Automation Partner',
       'page.desc':'SISTEG automates operations for SMB and mid-market companies in LATAM and the United States with AI Agents, Microsoft 365, Copilot, Power Platform and enterprise workflow automation.',
-      'nav.services':'Services','nav.workflow':'AI Workflows','nav.industries':'Industries','nav.cases':'Cases','nav.contact':'Contact','nav.cta':'Book AI Audit',
-      'hero.eyebrow':'AI Operations Partner · Microsoft Cloud Automation','hero.title':'Automate operations with <span class="gradient-text">AI Agents</span> and Microsoft 365.','hero.lead':'We design intelligent workflows, AI agents and Microsoft integrations to reduce manual work, accelerate processes and turn your operation into a scalable system.','hero.cta1':'Agendar AI Audit','hero.cta2':'Ver casos de uso',
+      'nav.services':'Services','nav.workflow':'AI Workflows','nav.industries':'Industries','nav.cases':'Cases','nav.faq':'FAQ','nav.contact':'Contact','nav.cta':'Book AI Audit',
+      'hero.eyebrow':'AI Operations Partner · Microsoft Cloud Automation','hero.title':'Automate operations with <span class="gradient-text">AI Agents</span> and Microsoft 365.','hero.lead':'We design intelligent workflows, AI agents and Microsoft integrations to reduce manual work, accelerate processes and turn your operation into a scalable system.','hero.cta1':'Book an AI Audit','hero.cta2':'See Use Cases',
       'proof.1':'automation potential in 30 days','proof.2':'years modernizing businesses','proof.3':'workflows and agents active','float.1':'manual work','float.2':'faster response','float.3':'AI agent routing',
       'dash.status':'Automation live','dash.side':'Operations OS','dash.item1':'AI Agents','dash.title':'AI Workflow Control','dash.p1':'Lead qualification','dash.p1s':'CRM + Email + AI summary','dash.p2':'Invoice processing','dash.p2s':'OCR + approval routing','dash.p3':'Support triage','dash.p3s':'AI agent + Teams alerts','dash.kpi1':'Hours saved','dash.kpi2':'Apps connected',
       'trust.label':'Built around your business stack',
@@ -579,6 +701,14 @@
       'metrics.label':'Operational ROI','metrics.heading':'Measure automation as an investment, not an experiment.','metric.1':'Hours saved monthly','metric.2':'Faster operations','metric.3':'Reduced admin costs','metric.4':'Faster response time','metric.5':'Productivity increase',
       'industries.label':'Vertical playbooks','industries.heading':'Automation designed for real operations.','industries.lead':'Every industry has different processes, risks and opportunities. We adapt AI workflows to the business context.',
       'cases.label':'Transformations','cases.heading':'Operational before and after.','cases.lead':'Representative examples of the impact we pursue: fewer manual tasks, more visibility and processes that scale.','ba.before':'Before','ba.after':'After','case.1.meta':'Legal operations','case.1.title':'Document intake automation','case.1.before':'Manual review and email follow-ups.','case.1.after':'AI extracts, classifies and routes files.','case.1.metric':'less admin handling time','case.2.meta':'Sales + support','case.2.title':'AI customer triage','case.2.before':'Slow response and no priority routing.','case.2.after':'Agent summarizes, tags and escalates.','case.2.metric':'faster first response','case.3.meta':'Microsoft 365','case.3.title':'SharePoint operations hub','case.3.before':'Files scattered across email and drives.','case.3.after':'Structured hub with permissions and workflows.','case.3.metric':'single source of truth',
+      'faq.label':'Frequently asked questions','faq.heading':'Clear answers before you start.','faq.lead':'What you need to know about scope, timelines, security, and how we work with your team.',
+      'faq.1.q':'What can SISTEG automate in the first 30 days?','faq.1.a':'We prioritize high-impact, fast-to-deploy workflows: automated lead qualification, AI-agent support triage, invoice and document processing, internal approvals in Microsoft Teams/SharePoint, and executive Power BI reporting.',
+      'faq.2.q':'Do we need Microsoft 365 Copilot licenses to work with you?','faq.2.a':'No. We build automations with Microsoft 365, Power Platform, n8n, and AI APIs without requiring Copilot licenses. If you plan to adopt Copilot, we prepare permissions, data hygiene, and use cases first so ROI is measurable.',
+      'faq.3.q':'How do you protect our data security and privacy?','faq.3.a':'We apply least-privilege access, role-based permissions, auditability, and clear data boundaries. We never expose credentials or train public models on confidential client data. An NDA is available upon request.',
+      'faq.4.q':'How much does an AI Audit or implementation cost?','faq.4.a':'The initial 30-minute discovery call is free with no commitment. Afterward, we deliver a practical roadmap with quick wins and fixed-scope pricing per phase or a monthly Managed AI Operations retainer.',
+      'faq.5.q':'Do you serve both Latin America and the United States?','faq.5.a':'Yes. We work remotely and seamlessly with English- and Spanish-speaking teams across Latin America and the United States, with executive response in under 24 business hours.',
+      'faq.6.q':'What is the difference between sisteg.net and sisteg.group?','faq.6.a':'sisteg.net focuses on AI Operations, AI agents, Microsoft 365, Copilot, Power Platform, and workflow automation for SMB and mid-market companies. Our sister company SISTEG GROUP Inc. (sisteg.group) leads industrial SCADA/PLC engineering, Honeywell Experion PKS, and enterprise web applications in the US.',
+      'trust.m1':'✓ Free 30-min assessment','trust.m2':'✓ NDA available on request','trust.m3':'✓ English & Spanish',
       'audit.label':'AI Automation Assessment','audit.heading':'Discover how much your business can automate in 30 days.','audit.lead':'We identify high-ROI processes, quick wins, data risks and a practical roadmap to implement AI + Microsoft Automation.','audit.cta1':'Get Automation Assessment','audit.cta2':'See transformations',
       'contact.label':'Strategy call','contact.heading':'Let’s talk about your operation.','contact.lead':'Tell us where the friction is. We will help you identify automatable processes, Microsoft 365 opportunities and AI use cases with clear ROI.','contact.location':'Latin America and United States','contact.response':'Executive response in under 24 hours',
       'form.nombre.label':'Full name','form.correo.label':'Business email','form.empresa.label':'Company','form.telefono.label':'Phone','form.servicio.label':'Priority area','form.mensaje.label':'What do you want to automate?','form.opt':'optional','form.submit':'Schedule a Strategy Call','form.privacy':'By submitting this form, your details will be used solely to respond to your inquiry. For privacy questions, contact info@sisteg.net.','form.sending':'Sending...','form.nombre.ph':'Alexandra Reyes','form.correo.ph':'alex@company.com','form.empresa.ph':'Your company name','form.telefono.ph':'+1 786 000 0000','form.mensaje.ph':'Example: support, quotes, documents, approvals, SharePoint, reporting...','select.default':'Select a priority','select.ai':'AI Automation','select.agents':'AI Agents','select.m365':'Microsoft 365 Optimization','select.copilot':'Copilot Enablement','select.power':'Power Platform Solutions','select.workflow':'Workflow Automation','select.managed':'Managed AI Operations','select.other':'Other','feedback.ok':'Message sent. We will contact you in under 24 hours.','err.nombre':'Please enter your full name.','err.correo':'Please enter a valid business email.','err.mensaje':'Please briefly describe what you want to automate.','err.server':'Message could not be sent. Please try again or email us at info@sisteg.net',

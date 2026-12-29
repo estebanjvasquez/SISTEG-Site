@@ -1,0 +1,36 @@
+# SISTEG — AI Operations & Microsoft Automation Partner
+
+> SISTEG helps SMB and mid-market companies across Latin America and the United States automate business operations using AI Agents, Microsoft 365, Copilot, Power Platform, and workflow automation (n8n, APIs, CRMs, ERPs).
+
+## Key Facts
+- Website: https://www.sisteg.net/
+- Contact: info@sisteg.net
+- Service regions: Latin America and the United States (bilingual EN / ES)
+- Sister / Corporate Engineering entity: SISTEG GROUP Inc. — https://www.sisteg.group/ (focused on industrial SCADA/PLC, Honeywell Experion PKS, custom web applications, and US enterprise engineering)
+- Response SLA: Under 24 business hours
+
+## Core Services
+- AI Automation: End-to-end intelligent workflows for documents, approvals, data routing, and communications.
+- AI Agents: Task-specific agents for customer support triage, lead qualification, operations, and internal knowledge retrieval.
+- Microsoft 365 Optimization: Architecture, migration, governance, and security for Teams, SharePoint, Exchange, and OneDrive.
+- Copilot Enablement: Data readiness, permission governance, high-ROI use cases, and team adoption for Microsoft 365 Copilot.
+- Power Platform Solutions: Custom Power Apps, Power Automate flows, and Power BI executive dashboards.
+- Workflow Automation: Cross-system integrations connecting n8n, REST APIs, CRMs, ERPs, email, and databases.
+- SharePoint Modernization: Structured intranets, document management, automated approvals, and enterprise search.
+- AI Customer Support: Automated ticket classification, assisted replies, knowledge base automation, and human escalation.
+- Managed AI Operations: Ongoing monitoring, tuning, governance, and support for production automations.
+- Security & Governance: Role-based access control, auditability, data boundaries, and responsible AI architecture.
+
+## Industries Served
+- Legal operations
+- Healthcare (non-PHI administrative & scheduling workflows unless under BAA)
+- Real Estate
+- Logistics & Supply Chain
+- Financial Services
+- Recruiting & Staffing
+- Construction
+- E-commerce
+
+## How to Engage
+- Primary offer: 30-minute AI Automation Assessment (no commitment) to identify quick wins, high-ROI workflows, data risks, and a practical 30-day roadmap.
+- Request an assessment: https://www.sisteg.net/#contacto or email info@sisteg.net.
